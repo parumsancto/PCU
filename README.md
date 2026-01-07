@@ -13,7 +13,10 @@ PCU software, developed for STM32 controllers (Cortex M4 core) from ST, is desig
 Software development - *IAR Embedded Workbench for ARM v8*
 ### Hardware
 Hardware development - *Proteus 8*
-
+## Board 3d models
+![Board view 45](https://github.com/parumsancto/PCU/blob/main/Hardware/3d%2045.png)
+![Board view top](https://github.com/parumsancto/PCU/blob/main/Hardware/3d%20top.png)
+![Board view bottom](https://github.com/parumsancto/PCU/blob/main/Hardware/3d%20bottom.png)
 ## Authors
 * **Artem Maslov** - [parumsancto](https://github.com/parumsancto)
 ## License
